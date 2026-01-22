@@ -89,4 +89,3 @@ It is highly relevant for **Data Analyst and Business Analyst roles**.
 
 ---
 
-## 📁 Repository Structure
